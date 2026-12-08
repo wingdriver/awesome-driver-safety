@@ -1,0 +1,4 @@
+# Sites that block automated link checkers but work in a browser
+https?://(www\.)?iso\.org/.*
+https?://(www\.)?nhtsa\.gov/.*
+https?://trid\.trb\.org/.*
