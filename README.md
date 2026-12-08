@@ -23,7 +23,8 @@ Maintained by [WingDriver](https://www.wingdriver.com). Pull requests welcome; s
 | 1.19 million road traffic deaths a year worldwide | [WHO, 2023](https://www.who.int/publications/i/item/9789240086517) |
 | 3,275 US deaths in distraction-affected crashes in 2023 | [NHTSA](https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813703) |
 | ~6,326 US deaths in drowsy-driving crashes in 2023 (estimate), vs 633 police-reported | [GHSA, 2026](https://www.ghsa.org/sites/default/files/2026-02/Wake_Up_Call_2026_Update.pdf) |
-| $61.7 billion: cost of crashes to US employers in 2023 | [NETS, 2026](https://trafficsafety.org/wp-content/uploads/2026/07/NETS-Cost-of-Crashes-Update_2026_Final.pdf) |
+| $61.7 billion: cost of crashes to US employers in 2023 | [NETS, 2026]([https://trafficsafety.org/wp-content/uploads/2026/07/NETS-Cost-of-Crashes-Update_2026_Final.pdf](https://www.businesswire.com/news/home/20260722134803/en/
+)) |
 
 A sourced CSV of these figures: [Drowsy and Distracted Driving Statistics 2026](https://www.kaggle.com/datasets/joocrisstomo/drowsy-and-distracted-driving-statistics-2026)
 
@@ -32,7 +33,8 @@ A sourced CSV of these figures: [Drowsy and Distracted Driving Statistics 2026](
 - [Global status report on road safety 2023](https://www.who.int/publications/i/item/9789240086517) - WHO's global baseline for the UN Decade of Action.
 - [Wake Up Call 2026 Update](https://www.ghsa.org/sites/default/files/2026-02/Wake_Up_Call_2026_Update.pdf) - GHSA on why drowsy driving is underreported about tenfold.
 - [Distracted Driving in 2023](https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813703) - NHTSA research note with US distraction and cellphone figures.
-- [Costs of Motor Vehicle Crashes to Employers (2026)](https://trafficsafety.org/wp-content/uploads/2026/07/NETS-Cost-of-Crashes-Update_2026_Final.pdf) - NETS on what crashes cost employers, on and off the job.
+- [Costs of Motor Vehicle Crashes to Employers (2026)]([https://trafficsafety.org/wp-content/uploads/2026/07/NETS-Cost-of-Crashes-Update_2026_Final.pdf](https://www.businesswire.com/news/home/20260722134803/en/
+)) - NETS on what crashes cost employers, on and off the job.
 - [Characteristics of crashes and injuries on delivery motorcycles](https://trid.trb.org/View/1925484) - 26,982 motorcycle-crash patients in Korean ERs; 14.4% were delivery riders.
 - [Real-time eye blink detection using facial landmarks](https://vision.fe.uni-lj.si/cvww2016/proceedings/papers/05.pdf) - Soukupová and Čech (2016), the eye aspect ratio (EAR) paper.
 
