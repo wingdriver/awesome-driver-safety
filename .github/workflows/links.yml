@@ -1,0 +1,16 @@
+# Checks every link in README.md weekly and on each change.
+name: Check links
+on:
+  push:
+  schedule:
+    - cron: "23 6 * * 1"
+  workflow_dispatch: {}
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress README.md
+          fail: true
